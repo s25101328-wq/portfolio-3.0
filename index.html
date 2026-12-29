@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KC Quinto 柯詩涵 | Personal website</title>
+<meta name="description" content="KC Quinto is an Information Management student at Shu-Te University in Kaohsiung who builds responsive websites and Y2K-inspired graphics.">
+<meta property="og:title" content="KC Quinto 柯詩涵 | Personal website">
+<meta property="og:description" content="KC Quinto is an Information Management student at Shu-Te University in Kaohsiung who builds responsive websites and Y2K-inspired graphics.">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" href="assets/camera.png">
+<script>
+  // set the saved mode before the page paints
+  try { document.documentElement.dataset.theme = localStorage.getItem("kc-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&family=Dela+Gothic+One&family=DotGothic16&family=Noto+Sans+TC:wght@400..900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top stage">
+  <div class="wrap">
+    <a class="brand" href="index.html">KC Quinto</a>
+    <nav class="tabs" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current=page><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a></li>
+        <li><a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>About</a></li>
+        <li><a href="projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 5"/></svg>Projects</a></li>
+        <li><a href="contacts.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg>Contacts</a></li>
+      </ul>
+    </nav>
+    <button class="mode" type="button" role="switch" aria-checked="false" aria-label="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4 8.5 8.5 0 1020 14.5z"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero stage">
+  <div class="wrap">
+    <div class="who">
+      <h1><span>KC</span> <span>Quinto</span></h1>
+      <span lang="zh-Hant">柯詩涵</span>
+    </div>
+    <div class="camwrap">
+      <div class="cam" role="group" aria-label="Camera showing KC's profile picture">
+        <button class="shutter" type="button">Shutter</button>
+        <div class="screen">
+          <div class="shot" data-look="Natural"><img src="assets/profile.jpg" alt="KC smiling at the camera, with long blonde hair and a red ruffled top" width="1200" height="900"></div>
+          <div class="hud" aria-hidden="true"><span class="l">Natural</span><span class="z">1.0x</span><span class="n"></span><span class="d"></span></div>
+          <div class="flash"></div>
+        </div>
+        <div class="keys">
+          <button class="key round" id="look" type="button">Filter</button>
+          <button class="key big" id="zin" type="button" aria-label="Zoom in">+</button>
+          <button class="key big" id="zout" type="button" aria-label="Zoom out">−</button>
+        </div>
+      </div>
+      <div class="tray"><p>The camera works. Pick a filter, then press the shutter.</p></div>
+    </div>
+    <div class="bio">
+      <p>I’m KC Roman Quinto, an Information Management student at <span class="nb">Shu-Te</span> University in Kaohsiung. I love turning ideas into clean, responsive websites using HTML, CSS, and JavaScript while adding my own creative touch through Adobe Photoshop, Illustrator, and <span class="nb">Y2K-inspired</span> design. Whether I’m coding a new layout, recreating a logo, or practicing my Mandarin, I’m always excited to learn something new and make my work feel both useful and uniquely mine.</p>
+      <div class="btns">
+        <a class="btn" href="projects.html">See my projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn line" href="contacts.html">Say hello</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="lead">
+      <h2>Things I’ve made</h2>
+      <a class="btn" href="projects.html">Open all five <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="strip">
+      <a href="projects.html#card" style="--ar:1.76"><span class="im"><img src="assets/card-front.jpg" alt="" loading="lazy"></span><span class="cap">KC Apparel &amp; Styling</span></a>
+      <a href="projects.html#poster" style="--ar:0.72"><span class="im"><img src="assets/quote-poster.jpg" alt="" loading="lazy"></span><span class="cap">Quiet Battles</span></a>
+      <a href="projects.html#bird" style="--ar:1.28"><span class="im"><img src="assets/red-bird.jpg" alt="" loading="lazy"></span><span class="cap">Red, redrawn</span></a>
+      <a href="projects.html#bulb" style="--ar:1.75"><span class="im"><img src="assets/lightbulb.jpg" alt="" loading="lazy"></span><span class="cap">Fish in a lightbulb</span></a>
+      <a href="projects.html#angel" style="--ar:0.75"><span class="im"><img src="assets/angel-portrait.jpg" alt="" loading="lazy"></span><span class="cap">Angel in the crowd</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="off section">
+  <div class="wrap">
+    <h2 class="sr">Outside of class</h2>
+    <p class="say" aria-live="polite">Outside of class, I’m probably <b>out with a compact digital camera.</b></p>
+    <div class="pick">
+      <button type="button" aria-pressed="true" aria-label="Compact cameras" data-say="out with a compact digital camera"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera.png"><img class="pixel" src="assets/camera.gif" alt="" width="320" height="320" loading=lazy></picture></button>
+      <button type="button" aria-pressed="false" aria-label="Photo editing" data-say="trying Y2K edits in Photoshop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edit.png"><img class="pixel" src="assets/edit.gif" alt="" width="320" height="320" loading=lazy></picture></button>
+      <button type="button" aria-pressed="false" aria-label="Outfits" data-say="putting an outfit together"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/outfit.png"><img class="pixel" src="assets/outfit.gif" alt="" width="320" height="320" loading=lazy></picture></button>
+      <button type="button" aria-pressed="false" aria-label="Mandarin" data-say="practicing my Mandarin"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hanzi.png"><img class="pixel" src="assets/hanzi.gif" alt="" width="320" height="320" loading=lazy></picture></button>
+      <button type="button" aria-pressed="false" aria-label="Monopoly Deal" data-say="playing Monopoly Deal with friends"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards.png"><img class="pixel" src="assets/cards.gif" alt="" width="320" height="320" loading=lazy></picture></button>
+    </div>
+    <a class="btn" href="about.html">More about me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section class="call stage">
+  <div class="wrap">
+    <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mail.png"><img class="pixel" src="assets/mail.gif" alt="" width="320" height="320" loading=lazy></picture>
+    <div>
+      <h2>Have an idea you want to try?</h2>
+      <p>A website, a logo, a photo edit, or just a hello. My inbox is open.</p>
+      <div class="btns"><a class="btn" href="contacts.html">Send me a message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>KC Quinto <span lang="zh-Hant">柯詩涵</span>, Kaohsiung</p>
+    <a href="https://github.com/s25101328-wq/portfolio" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.instagram.com/kissseey" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:s25101328@stu.edu.tw">Email</a>
+    <button type="button" data-top>Back to top</button>
+  </div>
+</footer>
+</body>
+</html>

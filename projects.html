@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects | KC Quinto</title>
+<meta name="description" content="Branding, typography, vector illustration and Photoshop work by KC Quinto.">
+<meta property="og:title" content="Projects | KC Quinto">
+<meta property="og:description" content="Branding, typography, vector illustration and Photoshop work by KC Quinto.">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" href="assets/camera.png">
+<script>
+  // set the saved mode before the page paints
+  try { document.documentElement.dataset.theme = localStorage.getItem("kc-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&family=Dela+Gothic+One&family=DotGothic16&family=Noto+Sans+TC:wght@400..900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top stage">
+  <div class="wrap">
+    <a class="brand" href="index.html">KC Quinto</a>
+    <nav class="tabs" aria-label="Main">
+      <ul>
+        <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a></li>
+        <li><a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>About</a></li>
+        <li><a href="projects.html" aria-current=page><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 5"/></svg>Projects</a></li>
+        <li><a href="contacts.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg>Contacts</a></li>
+      </ul>
+    </nav>
+    <button class="mode" type="button" role="switch" aria-checked="false" aria-label="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4 8.5 8.5 0 1020 14.5z"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="phead">
+  <div class="wrap">
+    <h1>Projects</h1>
+    <p>Five pieces, from a business card to a fish tank inside a lightbulb. Turn the card over, or open any picture full screen.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="branding" aria-pressed="false">Branding</button>
+      <button type="button" data-f="type" aria-pressed="false">Typography</button>
+      <button type="button" data-f="vector" aria-pressed="false">Illustration</button>
+      <button type="button" data-f="photo" aria-pressed="false">Photo editing</button>
+    </div>
+  </div>
+</section>
+
+<section class="proj b stage" id="card" data-type="branding">
+  <div class="wrap">
+    <div class="art"><button class="flip" type="button" aria-pressed="false" aria-label="Business card, turn over"><span><img src="assets/card-front.jpg" alt="Front: pink and gold KC monogram on black"><img src="assets/card-back.jpg" alt="Back: logo, tagline and contact details"></span></button></div>
+    <div>
+      <h2>KC Apparel &amp; Styling</h2>
+      <p class="kind">Business card for my fashion brand concept</p>
+      <p>The front shows my custom interlocking KC monogram in glossy pink and muted gold, framed by a thin border on deep black for a high-contrast, boutique feel. The back balances the logo with an easy-to-read contact layout, custom white icons, a QR code, and a bilingual tagline: <span class="nb" lang="zh-Hant">「一針一線，皆為氣質。」</span> Every stitch, pure elegance.</p>
+      <div class="btns"><button class="btn" id="flipbtn" type="button">See the back</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="proj a" id="poster" data-type="type">
+  <div class="wrap">
+    <div class="art"><button class="zoom" type="button" data-name="Quiet Battles" aria-label="View Quiet Battles full screen"><img src="assets/quote-poster.jpg" alt="Lavender scrapbook poster with butterflies, flowers and a quote about quiet battles and refusing to become bitter" width="841" height="1191" loading="lazy"></button></div>
+    <div>
+      <h2>Quiet Battles</h2>
+      <p class="kind">Poster and typography</p>
+      <p>A dreamy, scrapbook-inspired poster built around a quote on resilience and kindness. I layered soft lavender and pastel purple watercolor with torn-paper edges, grid lines, handwritten snippets, butterflies, sparkles, and flowers.</p>
+      <p style="margin-top:1rem">To guide the eye and carry the emotion, I paired bold serif lettering (QUIET BATTLES, BECOME BITTER) with flowing script (unspoken dreams, heart).</p>
+    </div>
+  </div>
+</section>
+
+<section class="proj b" id="bird" data-type="vector">
+  <div class="wrap">
+    <div>
+      <h2>Red, redrawn</h2>
+      <p class="kind">Vector illustration practice</p>
+      <p>I recreated Red, the iconic bird from Angry Birds, to practice building clean, balanced shapes with the Pen Tool. That meant the round silhouette, the angled eyebrows, the layered yellow beak, and the dark tail feathers, all with crisp black outlines and solid flat colors on a softly textured light gray background.</p>
+    </div>
+    <div class="art"><button class="zoom" type="button" data-name="Red, redrawn" aria-label="View Red, redrawn full screen"><img src="assets/red-bird.jpg" alt="Vector drawing of the red Angry Birds character with thick black eyebrows and a yellow beak" width="1400" height="1091" loading="lazy"></button></div>
+  </div>
+</section>
+
+<section class="proj wide" id="bulb" data-type="photo">
+  <div class="wrap">
+    <div class="art"><button class="zoom" type="button" data-name="Fish in a lightbulb" aria-label="View Fish in a lightbulb full screen"><img src="assets/lightbulb.jpg" alt="Glass lightbulb on its side holding splashing blue water and three orange-red fish" width="1800" height="1029" loading="lazy"></button></div>
+    <div class="txt">
+      <div><h2>Fish in a lightbulb</h2><p class="kind">Photo manipulation in Adobe Photoshop</p></div>
+      <p>I turned a simple glass bulb on a white background into a miniature underwater scene. Masking, blending modes, and layering fit the splashing water, rising bubbles, and three orange-red fish inside the curved glass, with one fish leaping through the splash. The natural reflections and soft shadows stay intact.</p>
+    </div>
+  </div>
+</section>
+
+<section class="proj a" id="angel" data-type="photo">
+  <div class="wrap">
+    <div class="art"><button class="zoom" type="button" data-name="Angel in the crowd" aria-label="View Angel in the crowd full screen"><img src="assets/angel-portrait.jpg" alt="Portrait of KC with glowing feathered wings and a halo in front of a motion-blurred crowd" width="1300" height="1740" loading="lazy"></button></div>
+    <div>
+      <h2>Angel in the crowd</h2>
+      <p class="kind">Portrait edit in Adobe Photoshop</p>
+      <p>This one blends fantasy with an urban street mood for a calm, dreamy contrast. Using masking, motion blur, and outer glow, I kept the subject in sharp focus against a fast-moving blue and orange crowd. Then I layered soft feathered wings, a glowing halo, and subtle sparkles to tie the lighting together.</p>
+      <div class="btns"><a class="btn" href="contacts.html">Ask me about an edit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>KC Quinto <span lang="zh-Hant">柯詩涵</span>, Kaohsiung</p>
+    <a href="https://github.com/s25101328-wq/portfolio" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.instagram.com/kissseey" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:s25101328@stu.edu.tw">Email</a>
+    <button type="button" data-top>Back to top</button>
+  </div>
+</footer>
+<dialog class="box" aria-label="Project picture">
+  <img src="assets/quote-poster.jpg" alt="">
+  <div class="bar"><p></p><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button><button class="btn line" id="close" type="button">Close</button></div>
+</dialog>
+</body>
+</html>
